@@ -1,0 +1,6 @@
+Isi paket ini
+- assets\icon\icon.png dan icon_foreground.png : ikon aplikasi (huruf P putih di atas #0F766E)
+- ikon_marketplace_512.png                      : ikon 512x512 untuk formulir marketplace
+- scripts\buat_keystore.ps1                     : pembuat keystore rilis
+
+Cara pakai: salin folder assets dan scripts ke C:\Users\npxny\patungin (gabungkan dengan yang ada).
